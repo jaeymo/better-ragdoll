@@ -1,0 +1,29 @@
+{
+    "name": "better-ragdoll",
+
+    "tree": {
+        "$className": "DataModel",
+
+        "ReplicatedStorage": {
+            "Packages": {
+                "$path": "Packages",
+                "BetterRagdoll": {
+                    "$path": "lib"
+                }
+            }
+        },
+
+        "ServerScriptService": {
+            "$path": "test/server"
+        },
+
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+
+            "StarterCharacterScripts": {
+                "$path": "test/client"
+            }
+        }
+    }
+
+}

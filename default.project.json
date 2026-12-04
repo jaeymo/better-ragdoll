@@ -1,0 +1,7 @@
+{
+    "name": "better-ragdoll",
+
+    "tree": {
+        "$path": "lib"
+    }
+}
