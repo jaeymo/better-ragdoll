@@ -2,6 +2,6 @@
     "name": "better-ragdoll",
 
     "tree": {
-        "$path": "lib"
+        "$path": "src"
     }
 }
