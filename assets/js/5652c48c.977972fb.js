@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[477],{4410:e=>{e.exports=JSON.parse('{"sourceUrl":"https://github.com/jaeymo/better-ragdoll/blob/main","baseUrl":"/better-ragdoll/","classOrder":["BetterRagdoll","Ragdoll"],"apiCategories":[]}')}}]);
