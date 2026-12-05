@@ -2,7 +2,7 @@
 name = "jaeymo/better-ragdoll"
 authors = ["Jaeymo <jaey.cyber@gmail.com>"]
 description = "A ragdoller with AJU support, working with both R6 and R15"
-version = "0.1.0"
+version = "0.2.0"
 license = "MIT"
 exclude = ["**"]
 include = ["src", "src/**", "wally.toml", "wally.lock", "default.project.json", "LICENSE", "README.md"]
@@ -10,4 +10,5 @@ registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 
 [dependencies]
+Janitor = "howmanysmall/janitor@1.18.3"
 Signal = "sleitnick/signal@2.0.3"

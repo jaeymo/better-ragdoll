@@ -1,0 +1,14 @@
+title = "Better Ragdoll"
+gitRepoUrl = "https://github.com/jaeymo/better-ragdoll"
+gitSourceBranch = "main"
+classOrder = ["BetterRagdoll", "Ragdoll"]
+style = "dark"
+
+[home]
+enabled = true
+includeReadme = true
+
+[docusaurus]
+  [docusaurus.themeConfig.colorMode]
+    defaultMode = "dark"
+    respectPrefersColorScheme = true
