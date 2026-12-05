@@ -18,7 +18,7 @@
   <a href="https://github.com/jaeymo/better-ragdoll/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/jaeymo/better-ragdoll?style=flat-square" /></a>
 </p>
 
-[**Docs**](https://jaeymo.github.io/better-ragdoll/) · [**Installation**](https://jaeymo.github.io/better-ragdoll/docs/installation) · [**Examples**](https://jaeymo.github.io/better-ragdoll/docs/Examples) · [**API**](https://jaeymo.github.io/better-ragdoll/api/BetterRagdoll)
+[**Docs**](https://jaeymo.github.io/better-ragdoll/) · [**Installation**](https://jaeymo.github.io/better-ragdoll/docs/installation) · [**Examples**](https://jaeymo.github.io/better-ragdoll/docs/examples) · [**API**](https://jaeymo.github.io/better-ragdoll/api/BetterRagdoll)
 
 </div>
 

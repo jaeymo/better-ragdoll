@@ -136,4 +136,4 @@ Require it once on the server and once on the client, even if you only plan on u
 
 ## Next
 
-Check out the [examples](/docs/Examples) or the [API reference](/api/BetterRagdoll).
+Check out the [examples](/docs/examples) or the [API reference](/api/BetterRagdoll).

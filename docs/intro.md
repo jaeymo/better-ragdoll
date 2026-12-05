@@ -9,7 +9,7 @@ Better Ragdoll is a ragdoll system for R6 and R15 characters. It works with both
 It's written in `--!strict` Luau and fully typed, so you get autocomplete and type checking for everything, including the `Ragdoll`, `Blueprint`, `Signal<T...>` and `Connection` types it exports.
 
 - [Installation](/docs/installation)
-- [Examples](/docs/Examples)
+- [Examples](/docs/examples)
 - [**API Docs**](/api/BetterRagdoll)
 
 ## Basics
