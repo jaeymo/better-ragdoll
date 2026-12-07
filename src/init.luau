@@ -58,10 +58,10 @@ export type LimbPair = Types.LimbPair
 	@interface Blueprint
 	@within BetterRagdoll
 	.Name string -- Must be unique.
-	.Sockets { [string]: SocketDefinition } -- Keyed by joint name.
+	.Sockets { [string]: SocketDefinition }
 	.CFrameOverrides { [string]: JointFrames }?
 	.NoCollisionPairs { LimbPair }?
-	.DoesSatisfyRequirements (ragdollOwner: Model) -> boolean -- Picks which characters this blueprint applies to.
+	.DoesSatisfyRequirements (ragdollOwner: Model) -> boolean
 ]=]
 
 --[=[
@@ -99,7 +99,7 @@ export type LimbPair = Types.LimbPair
 	.DisconnectAll (self) -> ()
 	.Destroy (self) -> ()
 
-	Exported as `BetterRagdoll.Signal<T...>`. This is [sleitnick's Signal](https://sleitnick.github.io/RbxUtil/api/Signal/), re-exported so you can type your own code with it.
+	Exported as `BetterRagdoll.Signal<T...>`. This is [sleitnick's Signal](https://sleitnick.github.io/RbxUtil/api/Signal/)
 
 	```lua
 	local connection: BetterRagdoll.Connection = BetterRagdoll.RagdollActivated:Connect(function(ragdoll)
@@ -178,7 +178,7 @@ local BetterRagdoll = {
 	LocalRagdollDeactivated = Signal.new() :: Signal<Ragdoll>,
 	Blueprint = require(script.Blueprint),
 	Ragdoll = require(script.Ragdoll),
-	Version = "0.2.0",
+	Version = "1.0.0",
 	_ragdolls = {} :: { [Model]: Ragdoll },
 }
 
@@ -312,7 +312,9 @@ end
 	The model needs a `Humanoid` and a `HumanoidRootPart`. If no blueprint is passed, the first registered one that matches is used.
 	Returns `nil` if the model can't ragdoll.
 
+	:::info Note
 	Clients can't add ragdolls to player characters or anything the server already set up.
+	:::
 
 	@method AddRagdoll
 	@within BetterRagdoll

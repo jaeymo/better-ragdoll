@@ -2,17 +2,15 @@
 
 # Better Ragdoll
 
-### A ragdoll system for R6 and R15, with or without AJU
+### R6 & R15 Ragdoll System —  Built for Roblox's Avatar Joint Upgrade (AJU)
 
 <p>
   <a href="https://wally.run/package/jaeymo/better-ragdoll"><img alt="Wally" src="https://img.shields.io/badge/wally-jaeymo%2Fbetter--ragdoll-orange?style=for-the-badge&logo=roblox&logoColor=white" /></a>
-  <a href="https://jaeymo.github.io/better-ragdoll/"><img alt="Docs" src="https://img.shields.io/badge/docs-moonwave-blueviolet?style=for-the-badge" /></a>
   <a href="https://opensource.org/licenses/MIT"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" /></a>
-  <a href="https://luau.org/"><img alt="Luau" src="https://img.shields.io/badge/Luau-strict-00A2FF?style=for-the-badge" /></a>
 </p>
 
 <p>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.2.0-blue?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue?style=flat-square" />
   <a href="https://github.com/jaeymo/better-ragdoll/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jaeymo/better-ragdoll?style=flat-square&color=gold" /></a>
   <a href="https://github.com/jaeymo/better-ragdoll/issues"><img alt="Issues" src="https://img.shields.io/github/issues/jaeymo/better-ragdoll?style=flat-square" /></a>
   <a href="https://github.com/jaeymo/better-ragdoll/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/jaeymo/better-ragdoll?style=flat-square" /></a>
@@ -25,15 +23,15 @@
 ---
 
 A ragdoll system for R6 and R15 characters. Supports both traditional `Motor6D` joints and the `AnimationConstraint` joints introduced with Roblox's Avatar Joint Upgrade (AJU).
-Works with standard characters, NPCs, and custom rigs, regardless of whether AJU is enabled. Written in strictly typed Luau.
+Works with standard characters, NPCs, and custom rigs!
 
 ## Setup
 ```toml
 [dependencies]
-BetterRagdoll = "jaeymo/better-ragdoll@0.2.0"
+BetterRagdoll = "jaeymo/better-ragdoll@1.0.0"
 ```
 
-Require the package once on the server and once on the client. Player characters are automatically set up after their appearance loads and ragdoll when they die.
+Require the package once on the server and once on the client.
 
 ```luau
 local BetterRagdoll = require(ReplicatedStorage.Packages.BetterRagdoll)
