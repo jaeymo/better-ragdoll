@@ -18,7 +18,7 @@ BetterRagdoll = "jaeymo/better-ragdoll@0.2.0"
 
 3. Run `wally install`.
 
-### Method #3 - HttpService
+### Method #2 - HttpService
 
 Paste this into the command bar in Studio and run it. It pulls the latest source from GitHub into `ReplicatedStorage.Packages`, replacing any existing `BetterRagdoll` and keeping your `Janitor` and `Signal` if you already have them.
 
@@ -116,6 +116,10 @@ else
 	warn(`Failed to install BetterRagdoll: {err}`)
 end
 ```
+
+### Method #3 - HttpService
+1. Visit the [latest release]()
+2. Under *Assets*, click `BetterRagdoll.rbxm`
 
 ## Requiring
 
