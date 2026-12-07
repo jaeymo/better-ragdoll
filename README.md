@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.2.0-blue?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue?style=flat-square" />
   <a href="https://github.com/jaeymo/better-ragdoll/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jaeymo/better-ragdoll?style=flat-square&color=gold" /></a>
   <a href="https://github.com/jaeymo/better-ragdoll/issues"><img alt="Issues" src="https://img.shields.io/github/issues/jaeymo/better-ragdoll?style=flat-square" /></a>
   <a href="https://github.com/jaeymo/better-ragdoll/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/jaeymo/better-ragdoll?style=flat-square" /></a>
