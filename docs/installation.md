@@ -117,8 +117,8 @@ else
 end
 ```
 
-### Method #3 - HttpService
-1. Visit the [latest release]()
+### Method #3 - Manual
+1. Visit the [latest release](https://github.com/jaeymo/better-ragdoll/releases)
 2. Under *Assets*, click `BetterRagdoll.rbxm`
 
 ## Requiring
