@@ -2,7 +2,7 @@
 name = "jaeymo/better-ragdoll"
 authors = ["Jaeymo <jaey.cyber@gmail.com>"]
 description = "A ragdoller with AJU support, working with both R6 and R15"
-version = "0.2.0"
+version = "1.0.0"
 license = "MIT"
 exclude = ["**"]
 include = ["src", "src/**", "wally.toml", "wally.lock", "default.project.json", "LICENSE", "README.md"]

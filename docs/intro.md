@@ -6,7 +6,7 @@ sidebar_position: 1
 
 Better Ragdoll is a ragdoll system for R6 and R15 characters. It works with both `Motor6D` joints and the `AnimationConstraint` joints from Roblox's Avatar Joint Upgrade (AJU), so it doesn't matter whether AJU is enabled.
 
-It's written in `--!strict` Luau and fully typed, so you get autocomplete and type checking for everything, including the `Ragdoll`, `Blueprint`, `Signal<T...>` and `Connection` types it exports.
+It's written in `--!strict` and fully typed, so you get autocomplete and type checking for everything, including the `Ragdoll`, `Blueprint`, `Signal<T...>` and `Connection` types it exports.
 
 - [Installation](/docs/installation)
 - [Examples](/docs/examples)
@@ -14,7 +14,7 @@ It's written in `--!strict` Luau and fully typed, so you get autocomplete and ty
 
 ## Basics
 
-Require the package once on the server and once on the client. Player characters are set up automatically after their appearance loads, and they ragdoll when they die.
+Require the package once on the server and once on the client. Player characters are set up automatically.
 
 ```lua
 local BetterRagdoll = require(ReplicatedStorage.Packages.BetterRagdoll)

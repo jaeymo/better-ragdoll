@@ -18,13 +18,6 @@ BetterRagdoll = "jaeymo/better-ragdoll@0.2.0"
 
 3. Run `wally install`.
 
-### Method #2 - Manual
-
-1. Grab the `.rbxm` for the version you want from the [`.rbxms`](https://github.com/jaeymo/better-ragdoll/tree/main/.rbxms) folder.
-2. Drag it into `ReplicatedStorage`. It comes as a `Packages` folder containing `BetterRagdoll`, `Janitor` and `Signal`.
-
-If you already have a `Packages` folder, move its contents into yours. `BetterRagdoll` needs `Janitor` and `Signal` to stay next to it.
-
 ### Method #3 - HttpService
 
 Paste this into the command bar in Studio and run it. It pulls the latest source from GitHub into `ReplicatedStorage.Packages`, replacing any existing `BetterRagdoll` and keeping your `Janitor` and `Signal` if you already have them.
