@@ -13,7 +13,7 @@ Better Ragdoll depends on [Janitor](https://github.com/howmanysmall/Janitor) and
 
 ```toml
 [dependencies]
-BetterRagdoll = "jaeymo/better-ragdoll@0.2.0"
+BetterRagdoll = "jaeymo/better-ragdoll@1.0.0"
 ```
 
 3. Run `wally install`.

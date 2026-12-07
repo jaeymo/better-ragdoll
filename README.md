@@ -28,7 +28,7 @@ Works with standard characters, NPCs, and custom rigs!
 ## Setup
 ```toml
 [dependencies]
-BetterRagdoll = "jaeymo/better-ragdoll@0.2.0"
+BetterRagdoll = "jaeymo/better-ragdoll@1.0.0"
 ```
 
 Require the package once on the server and once on the client.
